@@ -1,4 +1,7 @@
+
 import os
+from dotenv import load_dotenv
+load_dotenv()
 from psycopg2 import pool
 
 # Create connection pool (reusable connections)
